@@ -5,6 +5,6 @@ qa-results/
 .lighthouseci/
 lighthouse-report/
 docs/
-statistika/ppt
+statistika
 
 __pycache__/
