@@ -30,6 +30,18 @@ apa adanya (`/restek/` di ariadie.github.io).
   Dekan Fakultas Teknik 2024.
 - Pengurus 2026: `Pengurus UKM Rekayasa Teknologi Tahun 2026.pdf` (55 nama).
 
+### Tanggal berdiri
+
+Situs memakai **12 Maret 2012**. Dasar: LPM Ekspresi (9 Agustus 2012) menyebut UKM Restek
+"baru terbentuk beberapa waktu lalu"; tulisan pengurus 2013 mencatat ulang tahun Restek
+"yang ke-tiga" pada Maret 2015; UNY Community (2018) menyebut 12 Maret 2012; dan U-NITECH,
+kompetisi tahunan Restek, mulai digelar 2012.
+
+Halaman profil resmi UKM (`restek-uny.id/profil`) mencantumkan **27 Maret 2001** — tidak sesuai
+dengan sumber-sumber sezaman di atas dan kemungkinan salah tulis. Bila UKM dapat menunjukkan
+SK pendirian 2001 (misalnya untuk periode cikal bakal), ubah angka di `index.html`
+(tiga tempat), statistik tahun berdiri, dan satu kalimat penutup di `sambutan.html`.
+
 Setiap baris arsip di `prestasi.html` memuat tautan sumbernya. Angka yang tidak ditemukan sumber
 publiknya tidak dimasukkan.
 
