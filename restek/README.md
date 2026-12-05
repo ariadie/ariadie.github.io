@@ -30,6 +30,24 @@ apa adanya (`/restek/` di ariadie.github.io).
   Dekan Fakultas Teknik 2024.
 - Pengurus 2026: `Pengurus UKM Rekayasa Teknologi Tahun 2026.pdf` (55 nama).
 
+### Kanal media sosial (diperiksa 5 Desember 2026)
+
+| Akun | Alamat |
+| --- | --- |
+| UKM Instagram | `instagram.com/ukmrestekuny` |
+| UKM TikTok | `tiktok.com/@restekuny` |
+| UKM X | `x.com/ukmrestekuny` |
+| UKM YouTube | `youtube.com/channel/UCFsmp94ESpSeBJS9MsZEltQ` (kanal "RESTEK UNY") |
+| UKM LinkedIn | `linkedin.com/company/ukm-restek-uny` |
+| Garuda UNY | `instagram.com/garudauny`, `garudauny.id` |
+| Robotika | `instagram.com/unyrobotics`, `linkedin.com/company/uny-robotics-team` |
+| Rancang Bangun | `instagram.com/drb_uny`, `linkedin.com/company/divisi-rancang-bangun` |
+| INFINITE | `instagram.com/infinite.uny`, `infiniteuny.id` |
+| Ativator | `instagram.com/ativator_uny`, `linkedin.com/company/ativator-uny` |
+
+Handle Instagram diverifikasi dengan membuka tiap profil (nama akun cocok). `ttg-uny.site`
+(tercantum di LinkedIn Ativator) sudah mati — jangan dipasang.
+
 ### Tanggal berdiri
 
 Situs memakai **27 Maret 2001**, mengikuti halaman profil resmi UKM (`restek-uny.id/profil`), dan

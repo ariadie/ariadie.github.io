@@ -852,6 +852,107 @@ p:last-child {
   color: var(--text);
 }
 
+/* ---------- Kanal media sosial ---------- */
+
+.channels {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  margin-top: 40px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+
+.channel {
+  display: block;
+  padding: 20px 18px 22px;
+  background: var(--ink-2);
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+
+.channel:hover {
+  background: var(--panel);
+}
+
+.channel__net {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--amber);
+}
+
+.channel__handle {
+  display: block;
+  margin-top: 9px;
+  font-family: var(--font-display);
+  font-size: 1.06rem;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.channel__meta {
+  display: block;
+  margin-top: 7px;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.04em;
+  color: var(--muted-2);
+}
+
+.subhead {
+  margin: 48px 0 0;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted-2);
+}
+
+.dlinks {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line-strong);
+}
+
+.dlinks li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 20px;
+  padding: 14px 14px 14px 2px;
+  border-bottom: 1px solid var(--line);
+}
+
+.dlinks__name {
+  flex: 1 1 170px;
+  font-size: 0.98rem;
+  font-weight: 600;
+}
+
+.dlinks a {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-decoration: none;
+  color: var(--amber);
+}
+
+.dlinks a:hover {
+  color: #ffd166;
+  text-decoration: underline;
+}
+
+.dlinks a.dlinks__alt {
+  color: var(--muted);
+}
+
 /* ---------- Kartu pesan (bagian terang) ---------- */
 
 .paper {
@@ -1506,6 +1607,10 @@ p:last-child {
     gap: 30px;
   }
 
+  .channels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .divisions {
     grid-template-columns: 1fr;
   }
@@ -1534,6 +1639,18 @@ p:last-child {
   .footer__grid {
     grid-template-columns: 1fr;
     gap: 30px;
+  }
+
+  .channels {
+    grid-template-columns: 1fr;
+  }
+
+  .channel {
+    padding: 16px 16px 18px;
+  }
+
+  .dlinks__name {
+    flex: 1 1 100%;
   }
 
   .speech {
